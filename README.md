@@ -2,7 +2,7 @@
 
 右键点击 Windows 窗口的标题栏，选「置顶」，就能让它留在其他普通窗口上方。再点一次即可取消。
 
-**[下载 1.1 便携版](https://github.com/m1tsake/pin-it-up/releases/download/v1.1/Pin-it-up-1.1-win-x64.zip)** · [查看发布说明](https://github.com/m1tsake/pin-it-up/releases/latest)
+**[下载 1.1.1 便携版](https://github.com/m1tsake/pin-it-up/releases/download/v1.1.1/Pin-it-up-1.1.1-win-x64.zip)** · [查看发布说明](https://github.com/m1tsake/pin-it-up/releases/latest)
 
 适用于 Windows 10 / 11 x64，支持 32 位和 64 位桌面应用。免安装，不联网，不占用快捷键。
 
@@ -37,3 +37,11 @@
 构建结果位于仓库同级的 `Pin it up-build` 目录。第二条命令测试托盘窗口列表，第三条命令启动工具，分别用 64 位和 32 位测试窗口验证菜单、置顶顺序和退出恢复。运行集成测试前请先退出已有实例。
 
 便携包还包含使用说明和 [第三方运行库许可文件](licenses/)。
+
+## 许可
+
+Copyright (C) 2026 m1tsake
+
+Pin it up 的原创代码、脚本、图标和文档采用 [GNU GPL 第 3 版](LICENSE)（GPL-3.0-only）。你可以使用、修改和再分发本项目。分发程序时，请按 GPL 第 3 版的要求提供对应源码并保留许可声明。本项目不提供担保。
+
+第三方组件沿用各自的许可。便携包保留了 [MinGW-w64 运行库声明](licenses/MinGW-w64-runtime.txt) 和 [GCC 运行库例外条款 3.1](licenses/GCC-runtime-exception.txt)。[Pillow](https://pillow.readthedocs.io/en/stable/about.html#license) 仅用于绘制图标，不随程序分发。

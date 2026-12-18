@@ -16,3 +16,10 @@
 如果目标应用以管理员身份运行，工具也需要相同权限。部分受保护的窗口可能无法操作。
 
 项目主页  https://github.com/m1tsake/pin-it-up
+
+许可与源码
+Copyright (C) 2026 m1tsake
+Pin it up 采用 GNU GPL 第 3 版（GPL-3.0-only），不提供担保。
+许可全文见 LICENSE，第三方声明见 licenses 文件夹。
+本包为 1.1.1 许可更新，程序仍为 1.1。
+对应源码  https://github.com/m1tsake/pin-it-up/archive/refs/tags/v1.1.1.zip
