@@ -42,6 +42,6 @@
 
 Copyright (C) 2026 m1tsake
 
-Pin it up 的原创代码、脚本、图标和文档采用 [GNU GPL 第 3 版](LICENSE)（GPL-3.0-only）。你可以使用、修改和再分发本项目。分发程序时，请按 GPL 第 3 版的要求提供对应源码并保留许可声明。本项目不提供担保。
+Pin it up 的原创代码、脚本、图标和文档采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。
 
 第三方组件沿用各自的许可。便携包保留了 [MinGW-w64 运行库声明](licenses/MinGW-w64-runtime.txt) 和 [GCC 运行库例外条款 3.1](licenses/GCC-runtime-exception.txt)。[Pillow](https://pillow.readthedocs.io/en/stable/about.html#license) 仅用于绘制图标，不随程序分发。
